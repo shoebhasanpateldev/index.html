@@ -1,0 +1,2 @@
+# index.html
+THIS IS AN SMART WEBSITE
